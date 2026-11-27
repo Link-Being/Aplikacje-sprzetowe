@@ -6,12 +6,12 @@
 
 ; Kody pojedynczych segmentów dla wyświetlacza ze wspólną anodą (0 = włączony)
 ; Układ bitów: PB7..PB0 -> hgfedcba (segmenty g oraz h pozostają zgaszone)
-.equ seg_a = 0b11111110
-.equ seg_b = 0b11111101
-.equ seg_c = 0b11111011
-.equ seg_d = 0b11110111
-.equ seg_e = 0b11101111
-.equ seg_f = 0b11011111
+.equ seg_a = 0b00000001
+.equ seg_b = 0b00000010
+.equ seg_c = 0b00000100
+.equ seg_d = 0b00001000
+.equ seg_e = 0b00010000
+.equ seg_f = 0b00100000
 
 .cseg
 .org 0x0000
