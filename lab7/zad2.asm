@@ -61,7 +61,7 @@ loop:
 ; Podprogram opóźnienia (~0,2 s przy taktowaniu 4 MHz)
 .org 0x0100
 DELAY:
-    ldi r18, 4          ; Zmniejszono z 21 na 4, aby przyspieszyć animację
+    ldi r18, 21      
     ldi r19, 75
     ldi r20, 188
 L1: dec r20
